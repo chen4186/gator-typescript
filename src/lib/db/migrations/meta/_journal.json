@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1762239069507,
+      "tag": "0000_outgoing_pandemic",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1762240489642,
+      "tag": "0001_shiny_millenium_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1762240725278,
+      "tag": "0002_steady_jamie_braddock",
+      "breakpoints": true
+    }
+  ]
+}
